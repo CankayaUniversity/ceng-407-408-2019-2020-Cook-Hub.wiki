@@ -17,7 +17,7 @@ Cankaya University CENG407-408 Project
 
 ### Contents
 
-* [Literature search]()
+* [Literature search](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Literature)
 
 * [Requirements]()
 

@@ -1,7 +1,4 @@
-
-
-
-
+# Literature
 
 
 A Review of the Machine Learning Literature Relating to Digital Cooking Recipe Recommendation Service
@@ -25,7 +22,7 @@ October 17, 2019, version 0.1
 
 
 
-Abstract
+### Abstract
 
        Nowadays, most people are in a hustle. They have a busy work tempo or other daily hassle. So they neglect themselves. They don't even think about their health when preparing or eating food. At the same time, with the developing technology, people become lazy. Even when making plans, they use these high-tech machines. For examples in the evening, they even get help with what to cook at home. There are applications suggesting recipes for this. According to research on people, nowadays, time is more important than their health. Therefore, they prefer fast prepared meals like fastfood. And this threatens their health. Or let's say we cook at home. We can easily reach the recipes we want. The problem is that we don't know what should we eat for our health and body. At the same time, this recipe must comply with our taste. At this point, our application is created as a solution to these problems.  CookHub is a recipe recommendation  Android application. You  can find the recipes you are looking for. However, the app can also give you suggestions. But  it doesn't make the same suggestions to everyone. Instead , we offer personalized meals that meet certain conditions. For example, the health status of the person, taste, already existing materials in the house. While we were preparing this report, we reviewed the articles about Machine Learning, AI and Data Science. We also searched articles on health and diet to classify recipes that fit the health status of users. 
 
@@ -46,7 +43,7 @@ Keywords: Health, Recipe Recommendation, Machine Learning, Data Science, Android
 
 
 
-Introduction
+### Introduction
      With the developing technology, people meet all their needs with technology. The most practical for this is the use of mobile applications. Nowadays, people care about their time and want to speed up their work. Therefore, they prefer to look at a recipe from applications rather than from a book. The data sets of the applications contain an incredible amount of data (millions of recipes). Users cannot decide which of these data to choose. CookHub is designed to help these people. We ask questions to these users at the register step. We learn their health conditions, body mass measurements, the flavors they like to eat (roughly sweet, bitter, salty, spicy, etc.) via these questions. We prepare our recommendations based on this initial information. Later, users can evaluate recipes. We now consider these evaluations as we prepare new recommendations. Of course, we teach the algorithm to do this to our machine (application). 
      We used MySQL to hold this large data set. We chose Python to use Machine Learning effectively. In addition, we will use Pandas, Mathplotlib, Numpy, which are important Python libraries for us. Pandas is a software library for the Python programming language. it is used in computer programming, data processing and analysis. First, it provides data structures and operations for modifying tables and time series.[1] Matplotlib is a Python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms. We can generate plots, histograms, power spectra, bar charts, error charts, scatterplots, etc [2] NumPy (Numerical Python) is a mathematical library that allows us to perform scientific calculations quickly. It is based on numpy arrays. [3]
      We will use these libraries together. So we can process our large data set. When we recommend new recipes to users, we consider based on their previously preferred recipes and specified health status. We describe the characteristics of the recipes with short tags. For example, spicy, with eggs, lactose-free… We also keep these tags in the data set. With these tags are made from the best match to users. We scale the matching rate of the newly proposed recipe and user information with a term called “accuracy".
@@ -57,7 +54,7 @@ Introduction
 1) Adult weight increases proportionally to height squared
 2) BMI is a stature-independent measure of weight
 3) BMI has a good correlation with fat mass (i.e., population studies the r values are ∼0.7) [4]
-2. Related Works
+### 2. Related Works
      Cooking is an art and it has to be performed by rules to success. Also another important issue is the recipe of the food. These are the rules of the cooking a food. But how about health and taste? Not all foods are for all peoples taste and health. Why not to combine machine learning and cooking for the aim of health and perfect palatal delight.
      There is already a lot of service to search for recipes. For example, Google Recipe Search [5], Yummly, Foodily and MyTaste… Good results can be achieved by using these services. Because these services have many search capabilities. This makes it easy to use them. For example, applications have search limits such as ingredients, species, cooking time, portions and nutritional values. Some of this information is clearly marked as machine-readable. [6]
      Figure (a) is an easy-to-read flow chart. But the machine should have .csv file to understand the values ​​and data of the food recipe. [7]
@@ -132,7 +129,7 @@ Figure (c): A general architecture of Kivy.[13]
 
 
 
-Conclusion
+### Conclusion
      People are very busy in their daily lives. They want to get things done quickly. They even want speed while thinking. And, of course, when deciding. Sometimes they can't decide what to eat. They don't even know what should/shouldn’t eat. That’s why we decided to create an application that recommends both healthy and personalized recipes and shows you how to make it step by step. We have designed many algorithms to create this application. We have examined similar works from various articles. And we mentioned them in our report.
  
 
@@ -160,7 +157,7 @@ Conclusion
 
 
 
-4. References
+### 4. References
 
 [1]    https://pandas.pydata.org/
 [2]     https://matplotlib.org/

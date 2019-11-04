@@ -3,8 +3,11 @@
 A system for cooking recipies and the users that are not sure what to cook. This system also recommends recipies for each unique user via their taste. This taste is calculated by AI from the users previous selection of the foods by their tags. And users are able to add the ingerients that exists at home. Also system shows the availible recipies that the user can cook wıth the existing ingredents. Also user can view any kind of food by multi-searchıng tags. For using the entire system users must login to get counted on the AI. System will be desktop application. If any time remains system will be intagrated with mibile application(optinal).
 
 Advisor
+
 * Dr.Roya CHOUPANI
+
 Team Members 
+
 * Evrim Tugay Mutlu
 * Hasan Batuhan Hasanoğlu
 * Tolga Tolluoğlu

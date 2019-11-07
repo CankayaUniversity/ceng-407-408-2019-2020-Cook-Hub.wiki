@@ -34,12 +34,12 @@ The most distinctive point of our application is to care about the health of the
 
 Another feature of the application is a screen where you can click on the materials already available in your home. These materials of your choice will be matched to the tags in the data set in the background. And you will be offered what you can do with the materials in your home.
 
-     We also consider users' health conditions.  We could not do this without using certain mathematical formulas and research on this topic. In order to get the best efficiency in calorie and diet, we examined similar applications that serve the same purpose. We found that all of them used a BMI Calculator. So we will use it.
+We also consider users' health conditions.  We could not do this without using certain mathematical formulas and research on this topic. In order to get the best efficiency in calorie and diet, we examined similar applications that serve the same purpose. We found that all of them used a BMI Calculator. So we will use it.
 
-     Height and weight are an important variable in nutrition. Metrics that adjust weight for height, weight, and weight-related health risks and mortality. Ideal body weight (IBW) 2 was considered as “healthy” weight. The right conditions for BMI are:
+Height and weight are an important variable in nutrition. Metrics that adjust weight for height, weight, and weight-related health risks and mortality. Ideal body weight (IBW) 2 was considered as “healthy” weight. The right conditions for BMI are:
 
 1) Adult weight increases proportionally to height squared
-
+     
 2) BMI is a stature-independent measure of weight
 
 3) BMI has a good correlation with fat mass (i.e., population studies the r values are ∼0.7) [4]

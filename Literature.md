@@ -95,3 +95,40 @@ Netflix knows what to watch with these factors. It also looks at the following t
 * The devices you are watching Netflix on
 
 * How long you watch.
+
+All of these factors mentioned above are kept as data. These data are the inputs of the Netflix algorithm. (The algorithm is the sequence of steps and processes followed to solve a problem.) Netflix does not take age and gender into consideration when deciding on the most appropriate recommendations. [10]
+
+The Effectiveness of a Smartphone Application is an important concept for diet and healthy life. In 10 October 2018, José I Recio-Rodríguez and his team published an article about The Effectiveness of a Smartphone Application on Modifying the Intakes of Macro and Micronutrients in Primary Care. The objective of this study is to evaluate the long-term (12 months) effectiveness of adding a diet smartphone application to standard counseling to modify dietary composition (macro and micronutrients and food groups). According to this research consisting of nutritional counseling and a diet smartphone application, achieved better results than counseling alone in modifying the diet.[11]
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/LiteraturePictures/literature3.png)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/LiteraturePictures/literature4.png)
+
+**Figure (c):** Changes in macronutrients after randomization by group (repeated measures analysis). [11]
+
+Rapid developments in technology have encouraged the use of smartphones in health promotion research and practice. Although many applications (apps) relating to diet and nutrition are available from major smartphone platforms, relatively few have been tested in research studies in order to determine their effectiveness in promoting health. In qualitative studies, participants preferred applications that were quick and easy to administer, and those that increase awareness of food intake and weight management. In randomized trials, the use of smartphone apps was associated with better dietary compliance for lower calorie, low fat, and high fiber foods, and higher physical activity levels which resulted in more weight loss. 
+
+Smartphone apps are likely to be a useful and low-cost intervention for improving diet and nutrition and addressing obesity in the general population. The accuracy of diet and nutrition measurements obtained using mobile devices has generally been found to be good. Participants prefer applications that are quick and easy to administer and those that increase awareness of food intake and weight management. [12]
+
+The software toolkits and programming paradigms used by application developers have a large impact on the design of architecture and user interface of the applications they develop. Especially now, that technological advances are presenting us with affordable hardware that is capable of both sensing and displaying information with unprecedented accuracy, vividness, and bandwidth, there is an increased need to explore and develop tools that enable creative designers and developers to turn their ideas into reality. These tools must both allow for rapid prototyping to evaluate new ideas quickly, and be able to take advantage of the full computing power offered by cutting edge technology. Python Kivy framework is one them. [13]
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/LiteraturePictures/literature5.png)
+
+**Figure (d):** A general architecture of Kivy.[13]
+
+As a result of the lifestyle-related disease epidemic, dietary life is now attracting attention. Good eating habits are important for maintaining a healthy life. However, menu planning requires one to take various factors into consideration, such as the nutritional value, food in stock, food preferences, and cost. Thus, people need to expand a lot of effort toward planning their daily menu. Against this background, a number of cooking websites comprising various food recipes have recently been launched, such as Cookpad[14.1] and AllRecipes[14.2]. Many people refer to these websites when planning their menu. Cookpad contains 900,000 recipes and has 10,000,000 monthly users. This data reflects the high demand for recipe-providing services. However, these websites do not reflect user’s preferences and conditions, although these two factors need to be considered if the goal is to provide high-satisfactory recipes. 
+
+In January 2011, Mayumi Ueda and her team published an article about this subject. In their paper, they presented a method for extracting the user’s food preferences for recipe recommendation. Their method estimates a user’s preferences from his/her past actions, such as through their recipe browsing and menu planning history. For extracting the preferences, their method breaks recipes down into their ingredients and scores the recipes using the frequency and specificity of ingredients. Since their method can estimate the preferences through their browsing and cooking history, the user convey his/her preferences to the system without having to carry out any particular operation. [14]
+
+Another application that has parallel functions with us is Kochbot. Kochbot is a cooking assistant application for smartphones and tablet devices. This application allows you to search from a wide collection of recipes and explains cooking commands step by step. The most important feature of this application is that it is focused on speaking and listening. The main advantage of the application is that it has a hands-free scenario. and user satisfaction is quite high. [15]
+
+Internet provides us many knowledge sharing facility and searching  for any information from any corner of the world. Recipe websites are good examples of these knowledge sharings. People can find millions of recipes via using the internet.The manys recipes that internet provides is kind a diffucult for a person who just want to search a recipe  fits in his taste. In the Internet the most of these websites are simple minded as not reliable on recommendation system which was  recommends recipes based on rating and comment-based recipes in the site. In these cases a person who has been looking  for a recipe for his taste  can’t always happy about what they gets. 
+
+Bon Vivant is an interactive platform for discovering flavor mappings based on flavor compound analysis. It makes combinations of meals. It can match many factors, being able to do so. Eg ingredients, recipes, regional kitchens and aroma compounds. This platform enables the user to achieve a healthier lifestyle. Because it is based on nutritional requirements when making recommendations. [16]
+
+Smart mobile phones, which have entered almost every home in our age, do many things to make our lives easier. Good eating habits are important for a healthy life. How-ever food planning requires consideration of different factors, such as nutritional value, food in stock, food preferences, and cost. . Additionally, people need to expand a lot of effort and time towards to planning their daily food cooking. For these subjects a various websites provides various food recipes have been published in worldwide such as Cookpad[14.1] and Yahoo! Recipe[17]. Many people refers to these websites for answer their “how to cook” question. Cookpad contains now almost 100 million people around the world use Cookpad every month and over 4 million recipes have been created on the platform. It’s available in almost 70 countries around the world in 23 languages. [18]
+
+## 3.Conclusion
+
+     People are very busy in their daily lives. They want to get things done quickly. They even want speed while thinking. And, of course, when deciding. Sometimes they can't decide what to eat. They don't even know what should/shouldn’t eat. That’s why we decided to create an application that recommends both healthy and personalized recipes and shows you how to make it step by step. We have designed many algorithms to create this application. We have examined similar works from various articles. And we mentioned them in our report.
+

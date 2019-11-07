@@ -130,5 +130,67 @@ Smart mobile phones, which have entered almost every home in our age, do many th
 
 ## 3.Conclusion
 
-     People are very busy in their daily lives. They want to get things done quickly. They even want speed while thinking. And, of course, when deciding. Sometimes they can't decide what to eat. They don't even know what should/shouldn’t eat. That’s why we decided to create an application that recommends both healthy and personalized recipes and shows you how to make it step by step. We have designed many algorithms to create this application. We have examined similar works from various articles. And we mentioned them in our report.
+People are very busy in their daily lives. They want to get things done quickly. They even want speed while thinking. And, of course, when deciding. Sometimes they can't decide what to eat. They don't even know what should/shouldn’t eat. That’s why we decided to create an application that recommends both healthy and personalized recipes and shows you how to make it step by step. We have designed many algorithms to create this application. We have examined similar works from various articles. And we mentioned them in our report.
 
+
+## 4. References
+
+[1]     https://pandas.pydata.org/
+
+[2] 	https://matplotlib.org/
+
+[3]	https://numpy.org/ 
+
+[4]	The American Journal of Clinical Nutrition, Volume 103, Issue 5, May 2016, Pages 1193–1194,Available:  https://doi.org/10.3945/ajcn.116.134221
+
+[5]	http: //www.google.com/insidesearch/ features / recipes /
+
+[6]	http://microformats.org/wiki/ recipe formats
+
+[7]	https://www.aclweb.org/anthology/W14-2407/
+
+[8]	http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.666.1434&rep=rep1&type=pdf
+
+[9]	https://ieeexplore.ieee.org/abstract/document/7169757
+
+[10]	https://help.netflix.com/en/node/100639
+The Effectiveness of a Smartphone Application on Modifying the Intakes of Macro and Micronutrients in Primary Care: A Randomized Controlled Trial. The EVIDENT II Study (10 October 2018)
+
+[12]	Steven S Coughlin, Mary S. Whitehead, Joyce Q Sheats, January 2016,  Smartphone Applications for Promoting Healthy Diet and Nutrition: A Literature Review
+
+ [13] 	Kivy – A Framework for Rapid Creation of Innovative User Interfaces 
+Available: https://www.semanticscholar.org/paper/Kivy-A-Framework-for-Rapid-Creation-of-Innovative-Virbel-Hansen/bae0df60195a86fa7fd12172b026b32ff7cfbe1b
+
+[14.1]	Cookpad. http://cookpad.com/ , (Accessed 20 October 2019)
+
+[14.2]	AllRecipes. https://www.allrecipes.com/ , (Accessed 20 October 2019)
+
+[14]	M. Ueda, M. Takahata, and S. Nakajima. User’s food preference extraction for cooking recipe recommendation. In Proc. of the 2nd Workshop on Semantic Personalized Information Management: Retrieval and Recommendation, 2011 
+
+[15]	Ulrich Sch¨afer, Frederik Arnold, Simon Ostermann, and Saskia Reifers, 2013, Ingredients and Recipe for a Robust Mobile Speech-Enabled Cooking Assistant for German
+
+[16]http://www.oaijse.com/VolumeArticles/FullTextPDF/224_40.BON_VIVANT_AN_ARTIFICIAL_INTELLIGENCE_COOKING_APP.pdf
+
+[17]	https://loco.yahoo.co.jp/gourmet/recipes/
+
+[18]    https://medium.com/cookpadteam/cookpad-the-story-behind-the-platform-used-by-100-million-people-7060f7fa4833
+
+[19]	Brants, T.: TnT – A statistical part-of-speech tagger. In: Proc. of 6th ANLP, Seattle, Washington, pp. 224–231 (2000)Google Scholar Hamada, R., Okabe, J., Ide, I.: Cooking navi: Assistant for daily cooking in kitchen. In: Proc. of 13th ACM Int. Conf. on Multimedia, Singapore, pp. 371–374 (2005)Google Scholar
+
+[20]	Chouambe, L.C.: Dynamische Vokabularerweiterung für ein grammatikbasiertes Dialogsystem durch Online-Ressourcen, Studienarbeit, University of Karlsruhe (2006)Google Scholar
+
+[21]	Drozdzynski, W., Krieger, H.U., Piskorski, J., Schäfer, U., Xu, F.: Shallow processing with unification and typed feature structures — Foundations and applications. Künstliche Intelligenz 1, 17–23 (2004)Google Scholar
+
+[22]	Hamada, R., Okabe, J., Ide, I.: Cooking navi: Assistant for daily cooking in kitchen. In: Proc. of 13th ACM Int. Conf. on Multimedia, Singapore, pp. 371–374 (2005)Google Scholar
+
+[23] 	Martins, F.M., Pardal, J.P., Franqueira, L., Arez, P., Mamede, N.J.: Starting to cook a tutoring dialogue system. In: SLT Workshop 2008, pp. 145–148. IEEE (2008)Google Scholar
+
+[24] 	Petitpierre, D., Russell, G.: MMORPH – the Multext morphology program. Tech. rep., ISSCO, University of Geneva (1995)Google Scholar
+
+[25] 	Ribeiro, R., Batista, F., Pardal, J.P., Mamede, N.J., Pinto, H.S.: Cooking an ontology. In: Euzenat, J., Domingue, J. (eds.) AIMSA 2006. LNCS (LNAI), vol. 4183, pp. 213–221. Springer, Heidelberg (2006)CrossRefGoogle Scholar
+
+[26] 	Wasinger, R.: Dialog-based user interfaces featuring a home cooking assistant, University of Sydney, Australia (2001) (unpublished manuscript)Google Scholar
+
+[27]	https://en.wikipedia.org › wiki › Data_set
+
+[28]	https://en.m.wikipedia.org › wiki › Kaggle

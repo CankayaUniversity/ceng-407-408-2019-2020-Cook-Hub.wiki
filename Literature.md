@@ -44,3 +44,54 @@ Height and weight are an important variable in nutrition. Metrics that adjust we
 
 3) BMI has a good correlation with fat mass (i.e., population studies the r values are ∼0.7) [4]
 
+## 2. Related Works
+
+A recommender system refers to a system that is capable of predicting the future preference of a set of items for a user, and recommend the top items. One key reason why we need a recommender system in modern society is that people have too much options to use from due to the prevalence of Internet. So we will use the three machine learning algorithms about reccomender system. These algorithms are Singular Value decomposition (SVD) - Jaccard Similartiy Coefficient - Naive Bayes.
+
+The Jaccard Similarity Index (sometimes referred to as the Jaccard Similarity Coefficient) compares members for two sets to see which members are shared and which are separate. It is a test of correlation for the two data sets, varying from 0 per cent to 100 per cent. The higher the percentage, the more similar the two populations are. While simple to interpret, it is extremely sensitive to small sample sizes and may provide incorrect results, particularly with very small samples or data sets with missing observations.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/LiteraturePictures/literature1.png)
+
+**Figure (a):** Jaccard similarity is computed using the following formula
+
+The Naive Bayes algorithm is a simple probabilistic classifier that calculates a set of probabilities by counting a given data set's frequency and value combinations. The algorithm uses Bayes theorem which claims that, given the value of the category function, all attributes are equal. This contingent presumption of freedom seldom occurs to real-world applications, hence the description as Naive yet the algorithm continues to do well and learn quickly in various supervised classification problems. Classification algorithm performance is usually examined by evaluating the classification accuracy. Since classification is often a confusing issue, the correct answer can depend on the user. Standard analysis methods to algorithms such as evaluating the overhead space and time can be used, but these strategies are typically secondary. Evaluating which is better relies on consumers understanding the problem.
+
+SVD is used as a collaborative filtering (CF) algorithm in the context of recommendation systems. Collaborative filtering is a method for predicting a user item pair rating based on the user's history of ratings given to the item. Most CF algorithms are based on a user-item rating matrix where each row represents a user, each column represents an item. The entries in this matrix are the ratings given to items by users.
+
+Collaborative filtering(CF) is a technique that can be used by recommendation systems. Collaborative filtering in the newer, narrower sense is a form of automated predictions(filtering) concerning the user's desires by gathering tastes or taste data from many users(collaborating).
+
+Cooking is an art and it has to be performed by rules to success. Also another important issue is the recipe of the food. These are the rules of the cooking a food. But how about health and taste? Not all foods are for all peoples taste and health. Why not to combine machine learning and cooking for the aim of health and perfect palatal delight.
+
+There is already a lot of service to search for recipes. For example, Google Recipe Search [5], Yummly, Foodily and MyTaste… Good results can be achieved by using these services. Because these services have many search capabilities. This makes it easy to use them. For example, applications have search limits such as ingredients, species, cooking time, portions and nutritional values. Some of this information is clearly marked as machine-readable. [6]
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/LiteraturePictures/literature2.png)
+
+**Figure (b):** the actual steps of the recipe [7]
+
+A machine can not recommend every food to every human group. Everybody has different concerns like health, gluten free, calorie level, taste. By this reason machine have to learn these issues about each user group interactively. By this machine learning system recommendation system works more successful as the groups uses the system. Taste, health concerns etc. are detected by tags of the data in a data. Furthermore, we help people to plan their meals without eating foods they don’t like while they are improving their health and life standards.
+
+Despite technological advancement, people are still not implementing healthy diet programs. It is possible to find diet programs from books, websites and mobile applications. However, people prefer these programs to be personal. Finding such programs is not easy. So, the food mentioned in any diet program is not attractive. And users will not strictly follow the diet rules. In order to solve this problem, they create personalized meal plans suggestion systems. Studies on this subject have focused on general users. One of the main considerations when designing a proposal is that food and consumption are recurring. In fact, people eat at similar times a day and every day, and they plan their meals sequentially. A smart machine can help to pick healthy and tasty foods for them. [8]
+
+The usage of the internet make peoples life easy in any ways. Especially in needs like food. Recipe recognition with large multimodal food dataset is very important because the main challenge is size of the data set. Food category classification is a key technology for many food-related applications such as monitoring healthy diet, computational cooking, food recommendation system, etc. In, a novel smart phone application to record daily meal activities by image retrieval technique is developed. Based on this personal dietary data log system, they were able to conduct further usage preference experiments and food nutrition balance estimation.
+
+The Open Meal System aims to invent new intelligent cooking appliances. This is a Purdue University Technology Assisted Diet Assessment (TADA) project. The aim of the project is to develop a mobile food recorder. This device records diet information. The device plans this information on a daily basis. It considers daily nutritional intake. Food category classification should be in all these applications. [9]
+
+Recommendation system is a relative concept. Netflix is a good example for recommendation system. Netflix, to date, has just over 100 million subscribers on its platform. But with each subscription having multiple profiles, the real number is double that. That's a lot of data, and with over 80% of TV shows being watched on the platform, it has its work cut out, to keep people engaged. But it doesn't have to do all the hard work.
+
+Netflix effectively outsources some of the processes to you. Information on how you use the platform, how you rate content, and what you search for are all harvested and analyzed by Netflix to better improve your user experience.
+
+When you access the Netflix service, a suggestion system is activated. The main purpose of the system is to show you the ideal show or film. We can think of Netflix as a film catalog. In this catalog, movies that you are likely to watch are presented according to the following factors:
+
+* Your interactions with the Netflix service (such as your viewing history)
+
+* Other members with similar preferences
+
+* Types, categories, players, year of publication and so on. Information about topics
+
+Netflix knows what to watch with these factors. It also looks at the following to personalize a similar and best suggestion: 
+
+* The time of day you watch
+
+* The devices you are watching Netflix on
+
+* How long you watch.

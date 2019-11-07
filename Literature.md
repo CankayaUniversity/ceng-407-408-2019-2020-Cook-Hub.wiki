@@ -43,3 +43,4 @@ Height and weight are an important variable in nutrition. Metrics that adjust we
 2) BMI is a stature-independent measure of weight
 
 3) BMI has a good correlation with fat mass (i.e., population studies the r values are ∼0.7) [4]
+

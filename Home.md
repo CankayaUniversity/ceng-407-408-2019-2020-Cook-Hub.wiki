@@ -4,14 +4,14 @@ A system for cooking recipes and the users that are not sure what to cook. This 
 
 Advisor
 
-* Dr.Roya CHOUPANI
+* Dr.Roya CHOUPANI - roya@cankaya.edu.tr
 
 Team Members 
 
-* Evrim Tugay Mutlu
-* Hasan Batuhan Hasanoğlu
-* Tolga Tolluoğlu
-* Didem Erdivan
+* Evrim Tugay Mutlu - c1411039@student.cankaya.edu.tr
+* Hasan Batuhan Hasanoğlu - c1511030@student.cankaya.edu.tr
+* Tolga Tolluoğlu - c1511061@student.cankaya.edu.tr
+* Didem Erdivan - c1511021@student.cankaya.edu.tr
 
 This Project is prepared as a term project for; 
 

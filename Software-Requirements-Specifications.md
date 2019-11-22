@@ -18,7 +18,7 @@
 
   ## List of Figures 
 
-   **Figure1** Download Cook Hub Use Case Diagram
+   **Figure 1** Download Cook Hub Use Case Diagram
 
    **Figure 2** User Registration Use Case Diagram 
 

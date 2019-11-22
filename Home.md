@@ -1,6 +1,6 @@
 # Cookhub
 
-A system for cooking recipies and the users that are not sure what to cook. This system also recommends recipies for each unique user via their taste. This taste is calculated by AI from the users previous selection of the foods by their tags. And users are able to add the ingerients that exists at home. Also system shows the availible recipies that the user can cook wıth the existing ingredents. Also user can view any kind of food by multi-searchıng tags. For using the entire system users must login to get counted on the AI. System will be desktop application. If any time remains system will be intagrated with mibile application(optinal).
+A system for cooking recipes and the users that are not sure what to cook. This system also recommends recipes for each unique user via their taste. This taste is calculated by AI from the user's previous selection of the foods by their tags. And users are able to add the ingredients that exists at home. Also, the system shows the available recipes that the user can cook wıth the existing ingredients. Also, the user can view any kind of food by multi-searchıng tags. For using the entire system users must login to get counted on the AI. The system will be desktop applications. If any time remains system will be integrated with mobile application(optional).
 
 Advisor
 

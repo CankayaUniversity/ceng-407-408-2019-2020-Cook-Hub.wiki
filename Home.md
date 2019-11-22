@@ -21,9 +21,9 @@ Cankaya University CENG407-408 Project
 
 ### Contents
 
-* [Literature search](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Literature)
-
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Project-Work-Plan)
+
+* [Literature search](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Literature)
 
 * [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications)
 

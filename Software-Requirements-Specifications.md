@@ -52,3 +52,7 @@ This software system will be an cross platform application for any people who wa
 * Filter search by tags 
 * Recommendation system according to users choices
 * Create Shopping List
+
+### 1.4 Definitions, acronyms, and abbreviations
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRSDEF.png)

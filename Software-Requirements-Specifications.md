@@ -22,7 +22,7 @@
 
 [3. OVERALL DESCRIPTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications#2overall-description)
 
-[4. SPECIFIC REQUIREMENTS](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications#3specific-requirements)
+[4. SPECIFIC REQUIREMENTS(Functional&NonFunctional)](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications#3specific-requirements)
 
 [5. REFERENCES](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications#4references)
 
@@ -101,7 +101,7 @@ Cook Hub consists of these main tasks:
 
 Users of this application are any Android or IOS device users that load this application to their devices. All of the users are in the same class, only one type of user exits. The operating environment is, as just mentioned above, is an Android OS or IOS mobile device. An android or IOS device that can support basic dependencies of the application is expected for proper user experience. On the other hand, our database server and services can operate on any OS like Windows or Ubuntu that can supply the database server’s fundamental dependencies and needs. One important constraint is privacy and security. Users should be accessing only the authenticated data.
 
-## 3.SPECIFIC REQUIREMENTS 
+## 3.SPECIFIC REQUIREMENTS(Functional&NonFunctional) 
 
 In this chapter and its sections, the requirements are explained.
 

@@ -90,3 +90,35 @@ Cook Hub consists of these main tasks:
 * Create Diet Plan: At the register stage, we asked if the user had any significant health problems. We offer even more personalized recipes to the user if these health problems are associated with nutrition.
 
 * Create Shopping List: This is a task associated with the “Add ingredient in virtual Fridge” step. When you select a recipe, your virtual fridge and ingredients are compared. Then, this application create a shopping list of missing materials in your home.
+
+### 2.3 Constraints, Assumptions and Dependencies 
+
+Users of this application are any Android or IOS device user that loads this application to their devices. All of the users are in the same class, only one type of user exists. Operating environment is, as just mentioned above, is an Android OS or IOS mobile device. An android or IOS device that can support basic dependencies of the application is expected for proper user experience. On the other hand, our database server and services can operate on any OS like Windows or Ubuntu that can supply the database server’s fundamental dependencies and needs. One important constraint is privacy and security. Users should be accessing only the authenticated data.
+
+## 3.SPECIFIC REQUIREMENTS 
+
+In this chapter and its sections, the requirements are explained.
+
+## 3.1 Interface Requirements 
+
+There will be two interfaces in our system, one will be between user and system, and the other will be between system and database.
+
+## 3.2 Functional Requirements
+
+This section explains the use cases.
+
+## 3.2.1 3.2.1	Download Cook Hub Use Case
+
+**Use Case: **
+
+* App Market 
+
+* Apple Store
+
+* Google Play Store
+
+* Download Cook Hub
+
+**Diagram: **
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRS1.png)

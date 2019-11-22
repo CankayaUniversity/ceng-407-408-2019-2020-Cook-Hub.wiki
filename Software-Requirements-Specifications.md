@@ -55,4 +55,4 @@ This software system will be an cross platform application for any people who wa
 
 ### 1.4 Definitions, acronyms, and abbreviations
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRSDEF.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRSDEF2.png)

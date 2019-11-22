@@ -1,6 +1,6 @@
 # Cookhub
 
-A system for cooking recipes and the users that are not sure what to cook. This system also recommends recipes for each unique user via their taste. This taste is calculated by AI from the user's previous selection of the foods by their tags. And users are able to add the ingredients that exists at home. Also, the system shows the available recipes that the user can cook wıth the existing ingredients. Also, the user can view any kind of food by multi-searchıng tags. For using the entire system users must login to get counted on the AI. The system will be desktop applications. If any time remains system will be integrated with mobile application(optional).
+A system for cooking recipes and the users that are not sure what to cook. This system also recommends recipes for each unique user via their taste. This taste is calculated by AI from the user's previous selection of the foods by their tags. And users are able to add the ingredients that exist at home. Also, the system shows the available recipes that the user can cook wıth the existing ingredients. Also, the user can view any kind of food by multi-searchıng tags. For using the entire system users must login to get counted on the AI. The system will be desktop applications. If any time remains system will be integrated with mobile application(optional).
 
 Advisor
 
@@ -27,14 +27,10 @@ Cankaya University CENG407-408 Project
 
 * [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications)
 
-* [Design]()
-* [RAD]()
+---
 
-* [SDD]()
+Under Construction
 
-* [Installation]()
-
-* [User Manual]()
-
+---
 
 

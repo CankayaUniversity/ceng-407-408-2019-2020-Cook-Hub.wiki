@@ -57,11 +57,6 @@ This software system will be a cross-platform application for any people who wan
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRSDEF2.png)
 
-### 1.5 References
-
-[1] Spyder: The Scientific Python Development Environment – Documentation
-
-https://docs.spyder-ide.org/#spyder-the-scientific-python-development-environment-documentation
 
 ## 2.OVERALL DESCRIPTION 
 
@@ -343,3 +338,26 @@ The Cook Hub project’s respond and match system must run smoothly without dela
 ### 3.7	Safety Requirements 
 
 People have to consider and choose their diseases and allergies before they are searching for the food they liked otherwise they can take harm. While using the Cook Hub application users should have checked the oven and stove frequently and care for the timer at the application to avoid unexpected results.
+
+## 4.	REFERENCES 
+
+[1]    https://medium.com/cookpadteam/cookpad-the-story-behind-the-platform-used-by-100-million-people-7060f7fa4833
+
+[2]	https://en.wikipedia.org › wiki › Data_set
+
+[3]	https://en.m.wikipedia.org › wiki › Kaggle
+
+[4]	https://help.netflix.com/en/node/100639
+The Effectiveness of a Smartphone Application on Modifying the Intakes of Macro and Micronutrients in Primary Care: A Randomized Controlled Trial. The EVIDENT II Study (10 October 2018)
+
+[5]     http://cengproject.cankaya.edu.tr/wp-content/uploads/sites/10/2017/12/SRS-ieee-830-1998.pdf
+
+[6]     https://www.altexsoft.com/blog/business/functional-and-non-functional-requirements-specification-and-types/
+
+[7]     https://reqtest.com/requirements-blog/functional-vs-non-functional-requirements/
+
+[8]     http://user.ceng.metu.edu.tr/~e1679216/documents/SRS.pdf
+
+[9]     Spyder: The Scientific Python Development Environment – Documentation
+        https://docs.spyder-ide.org/#spyder-the-scientific-python-development-environment-documentation
+

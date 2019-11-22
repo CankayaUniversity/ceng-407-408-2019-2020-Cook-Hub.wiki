@@ -2,7 +2,13 @@
 
 Hasan Batuhan HASANOGLU, Didem ERDIVAN, Evrim Tugay MUTLU, Tolga TOLLUOGLU
 
-c1511030@student.cankaya.edu.tr, c1511021@student.cankaya.edu.tr, c1411039@student.cankaya.edu.tr, c1511061@student.cankaya.edu.tr
+c1511030@student.cankaya.edu.tr, 
+
+c1511021@student.cankaya.edu.tr, 
+
+c1411039@student.cankaya.edu.tr, 
+
+c1511061@student.cankaya.edu.tr
 
 Department of Computer Engineering, University of Cankaya
 October 17, 2019, version 0.1

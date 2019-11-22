@@ -373,3 +373,5 @@ The Effectiveness of a Smartphone Application on Modifying the Intakes of Macro 
         https://docs.spyder-ide.org/#spyder-the-scientific-python-development-environment-documentation
 
 [10]    https://www.draw.io/
+
+[11]    https://en.wikipedia.org › wiki › Use_case

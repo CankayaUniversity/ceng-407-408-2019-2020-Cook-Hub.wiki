@@ -18,17 +18,17 @@
 
   ## List of Figures 
 
-   Figure1 Download Cook Hub Use Case Diagram
+   **Figure1** Download Cook Hub Use Case Diagram
 
-   Figure 2 User Registration Use Case Diagram 
+   **Figure 2** User Registration Use Case Diagram 
 
-   Figure 3 Virtual Fridge Screen Use Case Diagram 
+   **Figure 3** Virtual Fridge Screen Use Case Diagram 
 
-   Figure 4 Search a Recipe Use Case Diagram 
+   **Figure 4** Search a Recipe Use Case Diagram 
 
-   Figure 5 Set Time Use Case Diagram 
+   **Figure 5** Set Time Use Case Diagram 
 
-   Figure 6 Shopping List Use Case Diagram 
+   **Figure 6** Shopping List Use Case Diagram 
 
 ## 1. INTRODUCTION 
 

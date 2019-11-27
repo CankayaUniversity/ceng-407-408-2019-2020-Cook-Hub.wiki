@@ -212,10 +212,13 @@ Figure 3 shows a participant Virtual Fridge screen use case diagram. Users can c
 **Use Case:**
 
 * Search
-* Search by Food
+* Search by Recipe or Ingredient
 * Search by Ingredient
 * With Virtual Fridge
 * Without Virtual Fridge
+* Make Recommendation
+* Results
+
 
 **Diagram:**
 
@@ -225,7 +228,7 @@ Figure 3 shows a participant Virtual Fridge screen use case diagram. Users can c
 
 **Brief Description:**
 
-Figure 4 shows participant Search a Recipe use case diagram. Users can search recipes in three ways which were; Search by Food, Search by Ingredient, Search by Tag. After the user has been select from this option and fulfills the selected option’s properties, he/she can review the result of the desired recipe/recipes.
+Figure 4 shows participant Search a Recipe Use Case Diagram. Users can search recipes in three ways which were; Search by Recipe or Ingredient, Search by Tag. After the user has been select from these options and fulfils the selected option’s properties, he/she can review the result of the desired recipe/recipes.
 
 **Initial Step-By-Step Description:**
 
@@ -233,34 +236,50 @@ Figure 4 shows participant Search a Recipe use case diagram. Users can search re
 2. If the user selects Search by Food option, the user can review the recipes by typing their desired food and the application will display the desired food’s recipe if that food’s recipe exists on the application’s database.
 3. If the user selects Search by Ingredient option, user can review the recipes from the application with two options which were; typing their desired ingredient by using auto-complete typing system or choosing ingredients by using multi-search selecting system from among the ingredients that have been saved before on the virtual fridge by the user.
 4. If the user selects Search by Tag option, the user can review the recipes by selecting from search criteria by using the auto-complete typing system or multi search selecting the system.
-5. After the user has select one of these options and uses it the application will display the desired recipe/recipes result.
+5. After the user has select one of these options and uses it the application will display the desired recipe/recipes result with respect to the Artificial Intelligence recommendation system.
 
-### 3.2.5 Set Timer Use Case
+### 3.2.5 Food Recommender System Use Case
 
 **Use Case:**
 
-* Set Time
-* Display Hours
-* Display Minutes
-* Set Date
-* Enable Alarm
-* Disable Alarm
+* Rate Recipe
+* Rate Recommendations
+* Make as Favourite Recipe
+* Make as Favourite Tag
+* Access Recommendations
+* Search by Recipe, Tags or Ingredient
+* Gather User data
+* Calculate Similarity Scores
+* Show Predictions
+
 
 **Diagram:**
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRS5.png)
 
-**Figure 5** Set Timer Use Case
+**Figure 5** Food Recommender System Use Case
 
 **Brief Description:**
 
-Figure 5 shows the participant Set Timer use case diagram. Users can enable an alarm with some notifications to write on it whenever he/she desires.
+Figure 5 shows the participant Food Recommender System use case diagram. Users can rate the recipes that they choose to love their taste and they can rate the Cook Hub’s Artificial Intelligence’s recommended recipes if they have wanted to. Users can favorite the recipes or tags that they wanted, Access recommendations and can search for recipes with 3 sub search algorithms. While the user uses food recommender service Cook Hub’s Artificial Intelligence at the back-end will gather the user data and calculate the similarity scores.
 
 **Initial Step-By-Step Description:**
 
-1. Users can make an alarm by selecting the Time which has components of hours and minutes.
-2. Users can change or make an alarm by setting a date on it. Users can enable alarm by every day if he/she is desired or can enable the wanted days by the user has selected.
-3. User can disable the alarm that he/she had done before.
+1. When the user uses the food recommender service he/she can search for recipes by using Search by Recipe, Tags, and Ingredient. Search by recipe let the user, their typed food comes to screen with its recipe, Search by Tag let the user, choose from different tags and system will display the fitted recipes that he/she has to choose before, Search by Ingredient let the user, choose the ingredients from its own virtual fridge or by typing each ingredient and system will display the fitted recipes that he/she has to choose or typed before.
+
+2. Users can favorite the recipes that they are enjoyed to eat it.
+
+3. Users can favorite the tags that they are often used for their search criteria.
+
+4. Users can rate the recipes that they have to want it by 1 to a maximum of 5. 1 means the user disliked the recipe while 5 means the user has enjoyed the recipe.
+
+5. Users can rate the Cook Hub’s Artificial Intelligence recommended recipe if they want it by 1 to a maximum of 5. 1  means the user disliked the recipe while 5 means the user has enjoyed the recipe.
+
+6. Cook Hub’s Artificial Intelligence will store the user’s data with log user activities, ingredient count in the virtual fridge, favorite food, etc. to give a better quality recommendation system.
+
+7. Cook Hub’s Artificial Intelligence will calculate similarities scores using Pearson correlation[2].
+
+8. Cook Hub’s Artificial Intelligence will show the prediction as a recommendation to the user due to calculated similarity scores.
 
 ### 3.2.6 Shopping List Use Case
 
@@ -288,11 +307,17 @@ Figure 6 shows the participant Shopping List use case diagram. Users can create 
 **Initial Step-By-Step Description:**
 
 1. If a user wants to create one or more shopping lists he/she can create one that will help to reduce their shopping time.
+
 2. Users can add or remove items in their current shopping list.
-3. Users can check off an item if the selected items have already in the virtual fridge or not. 
+
+3. User can check off an item if the selected items have already in the virtual fridge or not.
+
 4. User can rename the shopping list that he/she has created.
-5. User can switch between the shopping lists by choosing among the list names
+
+5. Users can switch between the shopping lists by choosing among the list names.
+
 6. Users can delete the shopping lists by choosing among the list names.
+
 7. After the user has done and bought all of the shopping list items, he/she can use add to the fridge button that will instantly remove all the current shopping list items and add them to the user’s own virtual fridge.
 
 ### 3.3	Non-Functional Requirements 
@@ -340,7 +365,9 @@ The Cook Hub project’s respond and match system must run smoothly without dela
 ### 3.6.3 Usability
 
 * Every recipe contains multiple tags
+
 * Every recipe contains multiple ingredients
+
 * Every recipe contains multiple levels of calorie
 
 ### 3.6.4 Adaptability
@@ -360,7 +387,7 @@ People have to consider and choose their diseases and allergies before they are 
 
 [1]    https://medium.com/cookpadteam/cookpad-the-story-behind-the-platform-used-by-100-million-people-7060f7fa4833
 
-[2]	https://en.wikipedia.org › wiki › Data_set
+[2]    Pearson Correlation score [http://en.wikipedia.org/wiki/Pearson_productmoment_correlation_coefficient] 
 
 [3]	https://en.m.wikipedia.org › wiki › Kaggle
 
@@ -381,3 +408,5 @@ The Effectiveness of a Smartphone Application on Modifying the Intakes of Macro 
 [10]    https://www.draw.io/
 
 [11]    https://en.wikipedia.org › wiki › Use_case
+
+[12]    https://en.wikipedia.org › wiki › Data_set

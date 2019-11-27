@@ -37,7 +37,7 @@
 
    **Figure 4** Search a Recipe Use Case Diagram 
 
-   **Figure 5** Set Time Use Case Diagram 
+   **Figure 5** Food Recommender System Use Case Diagram 
 
    **Figure 6** Shopping List Use Case Diagram 
 
@@ -50,13 +50,13 @@ Nowadays, most people are in a hustle. They have a busy work tempo or other dail
 
 ### 1.2 Purpose 
 
-The purpose of this document is to present a detailed description of the Cook Hub, an android application. It will explain the purpose and features of the system, interfaces of the system, what will the system do, the constraints under which it must operate and how the system will react to external stimuli. This document is intended for the acquirer which is the owner in this case.
+The aim of this document is; delineate the Project which called Cook Hub. Cook Hub is a recipe recommendation Android application. You can create your own virtual fridge which will be used for how to cook page. Also, you can find the recipes you are looking for. However, the app can also give you a recommendation. But it doesn't make the same suggestions to everyone. Instead, we offer personalized meals that meet certain conditions. 
 
 
 ### 1.3 Scope 
 This software system will be a cross-platform application for any people who want to use in their daily life. The system will be designed to help the user: 
 
-* Create virtual fridge for which food can cook 
+* Do we have the necessary ingredients to prepare recipes? In order to answer this question, we have created a virtual fridge in which we record the already existing food in the house.  
 * Search for cookable food 
 * Set Timer 
 * Create a Diet Plan 
@@ -84,6 +84,12 @@ Cook Hub consists of these main tasks:
 * Authentication 
 
 * Data Managing: We work with a very large data set. These data sets include recipes. We classified the characteristics of the recipe with short words that we call tag. We also use many different tags to describe the ingredients. Both of these information is stored in the data set.
+
+   In order to provide diversity in our application, we have presented thousands of recipes to the user. We have done long dataset research. A dataset is a collection of data. In the case of tabular data, a dataset corresponds to one or more database tables. Each column has a certain variable and each row has a specific record. [27] We first tried to answer that question: “Where can we find datasets?” Then we came across a lot of websites. Like “FiveThirtyEight, BuzzFeed News, Kaggle, Socrata, Awesome-Public-Datasets on GitHub, Google Public Datasets, UCI Machine Learning Repository, Data.gov”.
+
+We chose to use “Kaggle”. Kaggle allows users to find and publish data sets, explore and build models in a web-based data-science environment, work with other data scientists and machine learning engineers, and enter competitions to solve data science challenges. [28] Most of the datasets are available to use.  But it depends on the dataset. Some of the bigger companies have extra conditions that their data cannot be used without extra written permission.
+
+     The data set we use contains the following information; a step-by-step description of how to prepare and cook the food, ingredients in the food, calorie information, nutritional values, cooking time and so on.  
 
 * Tag-based search: The user is able to search for food of his/her choice from a feature suggestion table that we provide him/her. These features are matched to the tags in the data set in the background. Thus, suggestions become more customized.
 

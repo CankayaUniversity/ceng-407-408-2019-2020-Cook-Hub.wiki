@@ -89,7 +89,7 @@ Cook Hub consists of these main tasks:
 
 We chose to use “Kaggle”. Kaggle allows users to find and publish data sets, explore and build models in a web-based data-science environment, work with other data scientists and machine learning engineers, and enter competitions to solve data science challenges. [28] Most of the datasets are available to use.  But it depends on the dataset. Some of the bigger companies have extra conditions that their data cannot be used without extra written permission.
 
-     The data set we use contains the following information; a step-by-step description of how to prepare and cook the food, ingredients in the food, calorie information, nutritional values, cooking time and so on.  
+The data set we use contains the following information; a step-by-step description of how to prepare and cook the food, ingredients in the food, calorie information, nutritional values, cooking time and so on.  
 
 * Tag-based search: The user is able to search for food of his/her choice from a feature suggestion table that we provide him/her. These features are matched to the tags in the data set in the background. Thus, suggestions become more customized.
 

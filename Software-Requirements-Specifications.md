@@ -222,7 +222,7 @@ Figure 3 shows a participant Virtual Fridge screen use case diagram. Users can c
 
 **Diagram:**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRS4.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRS4Changed.jpg)
 
 **Figure 4** Search a Recipe Use Case
 
@@ -255,7 +255,7 @@ Figure 4 shows participant Search a Recipe Use Case Diagram. Users can search re
 
 **Diagram:**
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRS5.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SRSPictures/SRS5changed.jpg)
 
 **Figure 5** Food Recommender System Use Case
 

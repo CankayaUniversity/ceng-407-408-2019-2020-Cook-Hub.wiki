@@ -46,7 +46,7 @@
 
 ### 1.1 Problem Definition 
 
-Nowadays, most people are in a hustle. They have a busy work tempo or other daily hassles. So they neglect themselves. They don't even think about their health when preparing or eating food. At the same time, with developing technology, people become lazy. Even when making plans, they use these high-tech machines. For example in the evening, they even get help with what to cook at home. There are applications suggesting recipes for this. According to research on people, nowadays, time is more important than their health
+Nowadays, most people are in a hustle. They have a busy work tempo or other daily hassles. So they neglect themselves. They don't even think about their health when preparing or eating food. At the same time, with developing technology, people become lazy. Even when making plans, they use these high-tech machines. For example in the evening, they even get help with what to cook at home. There are applications suggesting recipes for this. According to research on people, nowadays, time is more important than their health.
 
 ### 1.2 Purpose 
 
@@ -85,7 +85,7 @@ Cook Hub consists of these main tasks:
 
 * Data Managing: We work with a very large data set. These data sets include recipes. We classified the characteristics of the recipe with short words that we call tag. We also use many different tags to describe the ingredients. Both of these information is stored in the data set.
 
-   In order to provide diversity in our application, we have presented thousands of recipes to the user. We have done long dataset research. A dataset is a collection of data. In the case of tabular data, a dataset corresponds to one or more database tables. Each column has a certain variable and each row has a specific record. [27] We first tried to answer that question: “Where can we find datasets?” Then we came across a lot of websites. Like “FiveThirtyEight, BuzzFeed News, Kaggle, Socrata, Awesome-Public-Datasets on GitHub, Google Public Datasets, UCI Machine Learning Repository, Data.gov”.
+In order to provide diversity in our application, we have presented thousands of recipes to the user. We have done long dataset research. A dataset is a collection of data. In the case of tabular data, a dataset corresponds to one or more database tables. Each column has a certain variable and each row has a specific record. [27] We first tried to answer that question: “Where can we find datasets?” Then we came across a lot of websites. Like “FiveThirtyEight, BuzzFeed News, Kaggle, Socrata, Awesome-Public-Datasets on GitHub, Google Public Datasets, UCI Machine Learning Repository, Data.gov”.
 
 We chose to use “Kaggle”. Kaggle allows users to find and publish data sets, explore and build models in a web-based data-science environment, work with other data scientists and machine learning engineers, and enter competitions to solve data science challenges. [28] Most of the datasets are available to use.  But it depends on the dataset. Some of the bigger companies have extra conditions that their data cannot be used without extra written permission.
 

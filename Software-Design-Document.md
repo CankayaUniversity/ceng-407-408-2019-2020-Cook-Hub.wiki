@@ -119,7 +119,9 @@ Figure 4 shows the main components of system and their functions. Relationships 
 4. User can update his/her personal information by selecting edit profile button from user menu.
 
 **Exception:** Database connection can be failed. 
+
 **Post Conditions:** None 
+
 **Priority:** Low
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SDDPictures/LoginUI.jpg)
@@ -145,7 +147,9 @@ Figure 4 shows the main components of system and their functions. Relationships 
 4.User can update his/her personal information by selecting edit profile button from user menu.
 
 **Exception:** None 
+
 **Post Conditions:** None 
+
 **Priority:** High
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SDDPictures/HomePageUI.jpg)
@@ -153,12 +157,15 @@ Figure 4 shows the main components of system and their functions. Relationships 
 **Figure 7** Home Page
 
 3. Search Screen
+
 **Summary:**  Users can manually search for recipes. They can search for food recipes by 3 ways; search by tag, search by ingredient, search by recipe. The recipes presented to them as a result of the search will again be limited according to their personal information. 
 
 **Actor:** User
+
 **Precondition:** Click Search Button. 
 
 **Basic Sequence:**
+
 1. If user chooses the “Search by Recipe”, with the name of the meal s/he can reach the recipe directly.
 2. If user chooses the “Search by Ingredient”, users will encounter two search methods. 
 3. With “Enter Ingredients” button the user will type the material name by hand. S/he will choose the materials s/he finds. Multisearch can be done here.
@@ -168,7 +175,9 @@ Figure 4 shows the main components of system and their functions. Relationships 
 7. Also if user clicks the “Enter Tag”, they can manually add tags. Recommended recipes will be include intersection of these tags.
 
 **Exception:** Database connection can be failed.  
+
 **Post Conditions:** None 
+
 **Priority:** Medium
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SDDPictures/SearchMainPageUI.jpg)

@@ -105,7 +105,7 @@ The Figure 3, shows that how the scenario generation works as an activity diagra
 
 Figure 4 shows the main components of system and their functions. Relationships between these tables are showed with links.
 
-### 2.2.2  User Interfaces
+### 2.3  User Interfaces
 
 1. Profile management
 

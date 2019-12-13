@@ -19,9 +19,11 @@
 
 [2.INTRODUCTION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document#1introduction)
 
-[3.DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document#2design-overview)
+[3. Recommender System](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document#24-recommender-system)
 
-[4. USE CASE REALIZATION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document#3-use-case-realization)
+[4.DESIGN OVERVIEW](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document#2design-overview)
+
+[5.USE CASE REALIZATION](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document#3-use-case-realization)
 
 
  ## List of Figures

@@ -48,9 +48,9 @@ This software system will be an cross platform application for any people who wa
 
 * Create Diet Plan 
 
-*Filter search by tags, ingredients or recipes
+* Filter search by tags, ingredients or recipes
 
-*Recommendation system according to users choices
+* Recommendation system according to users choices
 
 * Create Shopping List 
 
@@ -107,9 +107,11 @@ Figure 4 shows the main components of system and their functions. Relationships 
 ### 2.2.2  User Interfaces
 
 1. Profile management
+
 **Summary:** Users can Register, Login, Edit profile. The information that has entered in register part will help the system to recommend customized recipes.
 
 **Actor:** User
+
 **Precondition:** Download Cook Hub Application from app market.
 
 **Basic Sequence:**
@@ -197,6 +199,7 @@ Figure 4 shows the main components of system and their functions. Relationships 
 **Figure 11** Search by Tag
 
 4. Virtual fridge and Shopping List
+
 **Summary:**  After all searching steps, finally user find and select a recipe to prepare.  
 
 **Actor:** User
@@ -226,20 +229,21 @@ Figure 4 shows the main components of system and their functions. Relationships 
 
 5. Favourite Recipes 
 
-** Summary:**   Purpose of this page, user can click the star sign when they are on recipe screen. These starred recipes will be added to the favourite recipe list. 
+**Summary:**   Purpose of this page, user can click the star sign when they are on recipe screen. These starred recipes will be added to the favourite recipe list. 
 
-** Actor:** User
+**Actor:** User
 
-** Precondition:**  Choose a recipe. 
+**Precondition:**  Choose a recipe. 
 
-** Basic Sequence:** 
+**Basic Sequence:** 
+
 1. Users can create many recipe list by clicking the plus sign above. Then a new list will be created as a new tab.
 
-** Exception:**  None  
+**Exception:**  None  
 
-** Post Conditions:**  None 
+**Post Conditions:**  None 
 
-** Priority:**  Low
+**Priority:**  Low
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SDDPictures/FavouriteUI.jpg)
 

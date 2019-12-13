@@ -13,9 +13,12 @@
    Didem ERDİVAN - 201511021
 
 
-List of Figures
+ List of Figures
+
     * Figure 1 Glossary of SDD
+
     * Figure 2 Sequence Diagram
+
     * Figure 3 Activity Diagram
     * Figure 4 Class Diagram
     * Figure 5 Login Screen

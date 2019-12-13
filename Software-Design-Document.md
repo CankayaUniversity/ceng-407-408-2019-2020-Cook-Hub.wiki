@@ -31,7 +31,7 @@
  * Figure 13 Virtual Fridge 
  * Figure 14 Favourite Recipes
  * Figure 15 Block Diagram of System Components
- * Figure 16 Block Diagram of Decomposition
+ * Figure 16 Subsystem Decomposition Diagram
 
 ##  1.INTRODUCTION
 
@@ -250,6 +250,17 @@ Figure 4 shows the main components of system and their functions. Relationships 
 
 **Figure 14** Favourite Recipes
 
+## 2.4 Recommender System
+
+**Recommender System:**  A recommender system refers to a system that is capable of predicting the future preference of a set of items for a user and recommend the top items. The system will use one of the three algorithm. These are Singular Value decomposition (SVD) - Jaccard Similarity Coefficient - Naive Bayes.
+
+**Jaccard Similarity** - The Jaccard Similarity Index (sometimes referred to as the Jaccard Similarity Coefficient) compares members for two sets to see which members are shared and which are separate. It is a test of correlation for the two data sets, varying from 0 percent to 100 percent. The higher the percentage, the more similar the two populations are. While simple to interpret, it is extremely sensitive to small sample sizes and may provide incorrect results, particularly with very small samples or data sets with missing observations.
+
+**The Naive Bayes** - The Naive Bayes algorithm is a simple probabilistic classifier that calculates a set of probabilities by counting a given data set's frequency and value combinations. The algorithm uses Bayes theorem which claims that, given the value of the category function, all attributes are equal. This contingent presumption of freedom seldom occurs to real-world applications, hence the description as Naive yet the algorithm continues to do well and learn quickly in various supervised classification problems. Classification algorithm performance is usually examined by evaluating the classification accuracy. Since classification is often a confusing issue, the correct answer can depend on the user. Standard analysis methods to algorithms such as evaluating the overhead space and time can be used, but these strategies are typically secondary. Evaluating which is better relies on consumers understanding the problem.
+
+**Singular Value decomposition** - SVD is used as a collaborative filtering (CF) algorithm in the context of recommendation systems. Collaborative filtering is a method for predicting a user-item pair rating based on the user's history of ratings given to the item. Most CF algorithms are based on a user-item rating matrix where each row represents a user, each column represents an item. The entries in this matrix are the ratings given to items by users.
+
+
 ## 3. USE CASE REALIZATION
 
 ### 3.1. Project Components
@@ -262,5 +273,6 @@ All designed systems of the system are displayed in the block diagram in the fig
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SDDPictures/DecompositionDiagram.jpg)
 
-**Figure 16** Block Diagram of Decomposition
+**Figure 16** Subsystem Decomposition Diagram
+
 

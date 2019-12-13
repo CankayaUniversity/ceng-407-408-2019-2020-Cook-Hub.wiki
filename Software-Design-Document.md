@@ -60,3 +60,4 @@ This section provides information about the contents of the rest of the document
 
 ### 1.4 Glossary
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/SDDPictures/Glosary.png)

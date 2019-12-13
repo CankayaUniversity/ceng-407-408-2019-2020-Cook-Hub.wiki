@@ -1,6 +1,6 @@
 ###  ÇANKAYA UNIVERSITY
 
-#   Software Requirements Specification
+#   Software Design Document
 
 ###  Cook Hub: Cook Recipes and Virtual Fridge 
 

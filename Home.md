@@ -29,6 +29,7 @@ Cankaya University CENG407-408 Project
 
 * [Software Requirements Specifications](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications)
 
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document)
 ---
 
 Under Construction

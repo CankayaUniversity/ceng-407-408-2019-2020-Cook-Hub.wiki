@@ -12,7 +12,7 @@
 
    Didem ERDİVAN - 201511021
 
-
+[Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/SDD-COOKHUB.edited.docx)
 ## Contents
 
 [1.List of Figures](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Design-Document#list-of-figures)

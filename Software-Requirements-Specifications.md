@@ -14,6 +14,8 @@
 
    **Date: 12/11/2019**
 
+[Document](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/SRS-COOKHUB.edited.docx)
+
 ## Contents
 
 [1. List of Figures](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/wiki/Software-Requirements-Specifications#list-of-figures)

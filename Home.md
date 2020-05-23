@@ -35,7 +35,7 @@ Cankaya University CENG407-408 Project
 
 * [Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/TestPlan_Cookhub-408.pdf)
 
-
+* [Project Poster]()
 
 ---
 

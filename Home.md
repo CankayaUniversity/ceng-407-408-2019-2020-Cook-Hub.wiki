@@ -39,7 +39,7 @@ Cankaya University CENG407-408 Project
 
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/CookHUB_ProjectPoster.pdf)
 
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/CookHub_408Report.pdf)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/408COOKHUB_REPORT-Final.pdf)
 
 * [CookHub Demo Video](https://youtu.be/eDQo-bOqI_g)
 ---

@@ -6,6 +6,8 @@ A system for cooking recipes and the users that are not sure what to cook. This 
 
  [CookHub Website](https://cookhubb.wordpress.com/)
 
+ [CookHub 408 Presentasion](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/COOKHUB_408_presentasionPDF.pdf)
+
 [Documents](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/tree/master/Documents)
 
 **Advisor**
@@ -42,6 +44,8 @@ Cankaya University CENG407-408 Project
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Cook-Hub/blob/master/Documents/408COOKHUB_REPORT-Final.pdf)
 
 * [CookHub Demo Video](https://youtu.be/eDQo-bOqI_g)
+
 ---
+
 
 
